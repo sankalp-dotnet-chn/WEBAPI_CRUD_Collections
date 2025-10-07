@@ -3,7 +3,7 @@ using System;
 using System.Xml.Linq;
 using WEBAPI_CRUD_Collections.Models;
 
-namespace WEBAPI_CRUD_Collections.Repository
+namespace WEBAPI_CRUD_Collections.Repository.StudentRepo
 {
     public class StudentRepository : IStudentRepository
     {

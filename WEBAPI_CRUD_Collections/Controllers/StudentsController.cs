@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using WEBAPI_CRUD_Collections.Models;
-using WEBAPI_CRUD_Collections.Repository;
+using WEBAPI_CRUD_Collections.Repository.StudentRepo;
 
 // For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 

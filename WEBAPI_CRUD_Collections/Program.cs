@@ -1,5 +1,6 @@
-﻿using WEBAPI_CRUD_Collections.Repository;
-using WEBAPI_CRUD_Collections.Controllers;
+﻿using WEBAPI_CRUD_Collections.Controllers;
+using WEBAPI_CRUD_Collections.Repository.ProductRepo;
+using WEBAPI_CRUD_Collections.Repository.StudentRepo;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -9,6 +10,7 @@ builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddSingleton<IProductRepository, ProductRepository>();
 builder.Services.AddSingleton<IStudentRepository, StudentRepository>();
 
 var app = builder.Build();
